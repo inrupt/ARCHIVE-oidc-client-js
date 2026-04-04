@@ -1,3 +1,31 @@
+# ⚠️ ARCHIVED REPOSITORY ⚠️
+- archive_date: 2026-04-03
+- archived_by: avazinrupt
+- last_commit: f20b659
+- original_purpose: OpenID Connect (OIDC) and OAuth2 protocol support for browser-based JavaScript applications
+- deprecation_reason: No longer in use
+- replacement_solution: none
+- security_scan_partition: archived-repos
+- review_schedule: semi-annual
+- next_review: [2026-09-01]
+## 🚨 SECURITY WARNING 🚨
+This repository is **ARCHIVED** and **NO LONGER MAINTAINED**. It may contain:
+- Known security vulnerabilities that will NOT be fixed
+- Outdated dependencies with critical security issues
+- Deprecated practices that do not meet current security standards
+**DO NOT USE THIS CODE (E.G. IN PRODUCTION)**
+### ⛔ This Repository:
+- Is NOT actively maintained
+- Will NOT receive security updates
+- Will NOT receive bug fixes
+- Should NOT be used as a reference for current practices
+### 📞 Questions?
+Contact: [security@inrupt.com](mailto:security@inrupt.com)
+[https://inrupt.com/security](https://inrupt.com/security)
+---
+This repository is retained for compliance/historical purposes only under the Inrupt Source Code Archive Standards.
+---
+# Original README
 # Looking for a new maintainer
 
 I've been working as the main and (for the most part) only individual on this project for 6+ years. Much has changed since then in the work of JavaScript and many updates are needed here. I no longer have the time to keep up and maintain this library and project (well, really haven't for some time now as many know).
